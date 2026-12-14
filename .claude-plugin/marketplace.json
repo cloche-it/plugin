@@ -1,6 +1,6 @@
 {
   "name": "cloche",
-  "description": "Publish a client-side app with Cloche and share it with a link.",
+  "description": "Publish and share apps built with AI, and find what others built, with company security and data policies enforced on every version.",
   "owner": {
     "name": "Cloche",
     "email": "hi@cloche.dev"
@@ -9,7 +9,7 @@
     {
       "name": "cloche",
       "source": "./",
-      "description": "Publish a client-side app with Cloche and share it with a link."
+      "description": "Publish and share apps built with AI, and find what others built, with company security and data policies enforced on every version."
     }
   ]
 }

@@ -1,8 +1,8 @@
 {
   "name": "cloche",
   "displayName": "Cloche",
-  "version": "1.0.1",
-  "description": "Publish a client-side app with Cloche and share it with a link.",
+  "version": "1.0.6",
+  "description": "Publish and share apps built with AI, and find what others built, with company security and data policies enforced on every version.",
   "author": { "name": "Cloche", "email": "hi@cloche.dev", "url": "https://cloche.dev" },
   "homepage": "https://cloche.dev",
   "documentationUrl": "https://cloche.dev/docs/",
