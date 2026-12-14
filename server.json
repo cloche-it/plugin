@@ -3,7 +3,7 @@
   "name": "dev.cloche/cloche",
   "title": "Cloche",
   "description": "Publish and share apps built with AI, with company security and data policies enforced.",
-  "version": "1.0.1",
+  "version": "1.0.6",
   "websiteUrl": "https://cloche.dev",
   "repository": {
     "url": "https://github.com/cloche-it/plugin",
