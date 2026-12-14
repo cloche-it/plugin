@@ -1,6 +1,6 @@
 # Cloche plugin
 
-Cloche lets your agent publish a client-side app and share it with a link.
+Publish and share apps built with AI, and find what others built, with company security and data policies enforced on every version.
 
 ## Install
 

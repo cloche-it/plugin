@@ -1,11 +1,11 @@
 ---
 name: cloche
-description: Publishes client-side apps to Cloche and returns a share link. Use when someone asks to publish, deploy, host, share, or get a link to an app they are building.
+description: Publishes apps to Cloche and shares them under the organization's access rules. Use when someone asks to publish, deploy, host, share, or get a link to an app they are building.
 ---
 
 # Cloche
 
-Cloche publishes client-side apps. Use its tools to publish the app and create a share link when asked.
+Cloche publishes apps and shares them. Use its tools to publish the app and create a share link when asked.
 
 Before publishing, use the MCP server's deploy instructions. If they are not
 in context, call `get_deploy_instructions`.
