@@ -5,12 +5,7 @@
   "description": "Publish and share apps built with AI, and find what others built, with company security and data policies enforced on every version.",
   "author": { "name": "Cloche", "email": "hi@cloche.dev", "url": "https://cloche.dev" },
   "homepage": "https://cloche.dev",
-  "documentationUrl": "https://cloche.dev/docs/",
-  "supportUrl": "https://github.com/cloche-it/plugin#support",
-  "privacyPolicyUrl": "https://cloche.dev/privacy/",
-  "termsOfServiceUrl": "https://cloche.dev/terms/",
   "repository": "https://github.com/cloche-it/plugin",
   "license": "MIT",
-  "icon": "./.claude-plugin/icon.png",
   "keywords": ["deploy", "hosting", "share", "apps", "mcp"]
 }
