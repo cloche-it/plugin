@@ -1,6 +1,6 @@
 {
   "name": "cloche",
-  "version": "1.0.6",
+  "version": "1.0.8",
   "description": "Publish and share apps built in Codex, and find what others built, with company security and data policies enforced on every version.",
   "author": {
     "name": "Cloche",
@@ -20,7 +20,7 @@
   "interface": {
     "displayName": "Cloche",
     "shortDescription": "Build, publish and share apps",
-    "longDescription": "Publish and share apps built in Codex. Cloche hosts each app, handles sign-in, and enforces company security and data policies on every version.\n\nApp inventory. Every app published to Cloche joins the organization's inventory, whether it was built in Codex or any other AI. Teammates find shared apps in team and org-wide folders, and can use those apps or start from a template instead of building from scratch.\n\nAccess. Each app opens only for the people it's shared with. Data from connected sources follows existing permissions, so each viewer sees only what they can already see there.\n\nSecurity. Each app has its own isolated database. Publishing is blocked if an app exposes credentials. Organization settings can also block apps from reaching unapproved services, require approval before a new version goes live, and flag personal data.\n\nIn Codex, Cloche can:\n- Publish a new app, or update one at the same link\n- Check whether an app is live, and see why a publish failed so it can be fixed\n- Share an app, see who can open it, and remove access\n- Add and edit the data saved in an app, such as RSVPs or form responses\n- Connect an app to live data from other tools, without pasting data or passwords into the chat\n\nSign-in to Cloche happens in the browser the first time it connects.",
+    "longDescription": "Publish and share apps built in Codex. Cloche hosts each app, handles sign-in, and enforces company security and data policies on every version.\n\nApp inventory. Every app published to Cloche joins the organization's inventory, whether it was built in Codex or any other AI. Teammates find shared apps in team and org-wide folders, and can use those apps or start from a template instead of building from scratch.\n\nAccess. A new app is private unless it's published to a shared folder. You choose who can open it: people you invite, anyone with a share link, anyone who signs up for Cloche, or everyone on the web. Data from connected sources loads with each viewer's own access. If the app's owner keeps a copy instead, everyone who can open the app sees that copy.\n\nSecurity. Each app has its own isolated database. Publishing is blocked if an app exposes credentials. Organization settings can also block apps from reaching unapproved services, require approval before a new version goes live, and flag personal data.\n\nIn Codex, Cloche can:\n- Publish a new app, or update one at the same link\n- Check whether an app is live, and see why a publish failed so it can be fixed\n- Share an app, see who can open it, and remove access\n- Add and edit the data saved in an app, such as RSVPs or form responses\n- Connect an app to live data from other tools, without pasting data or passwords into the chat\n\nSign-in to Cloche happens in the browser the first time it connects.",
     "developerName": "Cloche",
     "category": "Developer Tools",
     "capabilities": [
