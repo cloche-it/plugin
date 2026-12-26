@@ -4,7 +4,7 @@ Publish and share apps built with AI, and find what others built, with company s
 
 ## Install
 
-Ask your agent to follow the [Cloche setup instructions](https://cloche.dev/agent-setup/prompt.md). It will connect the MCP server and verify the connection.
+The [Cloche docs](https://cloche.dev/docs/) have setup steps for Claude, ChatGPT, Codex and other AI apps.
 
 In Claude Code, add this repository as a marketplace with `/plugin marketplace add cloche-it/plugin`, then install with `/plugin install cloche@cloche`.
 
@@ -22,11 +22,11 @@ The plugin connects your agent to Cloche's MCP server. Its tools act as you, wit
 - **Change who can open an app.** Make an app public to anyone on the web, open it to anyone who signs up for Cloche, or make it private again. Making it private stops every share link. Create a share link that works without sign-in, or stop one. Invite a person to use or edit an app, or take their access back.
 - **Send email.** Inviting a new email address sends that person an invitation from Cloche. An invitation can also ask them to join your organization. An app can be set to email people when a record is assigned to them or mentions them, so adding or editing a record can send an email.
 - **Add and change records.** Add a record to an app, or overwrite fields in one. The old values of those fields are not kept.
-- **Ask for data.** Request data from another service or a company database, including changes the app may make there. You approve the exact data and changes on a Cloche page first.
+- **Ask for data.** Request data from another service or a company database, including changes the app may make there, such as adding, changing or removing a row. You approve the exact data and changes on a Cloche page first.
 - **Suggest company definitions.** Propose a definition for your organization. Nothing changes until an owner accepts it.
-- **Read.** List your apps, and read their files, status, records and who has access.
+- **Read.** List your apps, and read their files, status, records and who has access. Read your organization's definitions.
 
-No tool deletes an app or a record. You delete an app yourself in Cloche. No tool makes a payment or a purchase.
+You delete an app yourself in Cloche. No tool makes a payment or a purchase.
 
 ## Data and privacy
 
